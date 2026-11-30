@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071827">
+    <meta id="meta-description" name="description" content="99free abre datos, preguntas y relatos para imaginar un futuro más justo y consciente.">
+    <title id="page-title">99free | Altar de la Verdad Eterna</title>
+    <link rel="preload" as="image" href="assets/earth-at-night.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" id="brand-home" href="#inicio" aria-label="99free, inicio">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M26.4 5.1A16 16 0 1 0 34.9 29 13.2 13.2 0 1 1 26.4 5.1Z" fill="currentColor"/>
+            <path d="M24 8.1c4.9 1.7 8.3 6.4 8.3 11.9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.4" opacity=".6"/>
+            <circle cx="31.5" cy="7.2" r="1.4" fill="#e8f45c"/>
+          </svg>
+          <span>99free<span class="brand-dot">.</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="menu">Menú</button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+          <a href="#verdad" data-i18n="nav.truth">La verdad</a>
+          <a href="#mapa" data-i18n="nav.map">El mapa</a>
+          <a href="#voces" data-i18n="nav.voices">Las voces</a>
+          <a href="#participa" data-i18n="nav.join">Participa</a>
+        </nav>
+        <div class="language-switch" id="language-switch" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/earth-at-night.jpg" alt="" fetchpriority="high">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content page-width">
+          <p class="eyebrow"><span class="signal-dot"></span><span data-i18n="hero.eyebrow">Un mundo compartido · Datos 2025</span></p>
+          <p class="hero-kicker" data-i18n="hero.kicker">Altar de la Verdad Eterna</p>
+          <h1 id="hero-title" data-i18n="hero.title">El 1% tiene y decide todo.</h1>
+          <p class="hero-copy" data-i18n="hero.copy">La riqueza sí puede medirse. La influencia sobre las decisiones exige preguntas y datos propios. Empecemos por mirar el reparto.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#mapa" data-i18n="hero.action">Explorar los datos</a>
+            <a class="button button-quiet" href="#verdad" data-i18n="hero.secondary">La consigna y la evidencia</a>
+          </div>
+          <p class="hero-caption"><span class="caption-mark" aria-hidden="true">✳</span><span data-i18n="hero.imageNote">Luces nocturnas observadas por satélite · NASA/NOAA</span></p>
+        </div>
+        <a class="hero-scroll" href="#verdad" aria-label="Scroll to content"><span aria-hidden="true"></span></a>
+      </section>
+
+      <section class="statement-section section-space" id="verdad" aria-labelledby="statement-title">
+        <div class="page-width statement-grid">
+          <div>
+            <p class="eyebrow eyebrow-dark" data-i18n="statement.eyebrow">La pregunta que nos reúne</p>
+            <h2 id="statement-title" data-i18n="statement.title">Una consigna puede abrir una conversación. La evidencia la hace más profunda.</h2>
+          </div>
+          <div class="statement-copy">
+            <blockquote data-i18n="statement.quote">«El 1% tiene y decide todo, sin misión ni visión de un futuro libre y espiritual».</blockquote>
+            <p data-i18n="statement.note">Esta es la consigna de 99free, no una estadística literal. El gráfico mide concentración de riqueza e ingresos; no mide por sí solo quién toma decisiones políticas.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="data-section section-space" id="mapa" aria-labelledby="data-title">
+        <div class="page-width">
+          <div class="section-heading data-heading">
+            <div>
+              <p class="eyebrow" data-i18n="data.eyebrow">La distribución global · 2025</p>
+              <h2 id="data-title" data-i18n="data.title">Mucha riqueza, pocas manos.</h2>
+              <p class="section-intro" data-i18n="data.intro">Compara qué parte de los ingresos y de la riqueza corresponde a cada grupo de adultos en el mundo.</p>
+            </div>
+            <div class="metric-switch" id="metric-switch" role="group" aria-label="Choose an indicator / Elige un indicador">
+              <button type="button" data-metric="wealth" aria-pressed="true" data-i18n="data.wealth">Riqueza</button>
+              <button type="button" data-metric="income" aria-pressed="false" data-i18n="data.income">Ingresos</button>
+            </div>
+          </div>
+
+          <div class="data-layout">
+            <div class="chart-panel">
+              <div class="chart-title-row">
+                <p class="chart-label" id="chart-label" data-i18n="chart.wealthTitle">Parte de la riqueza personal global</p>
+                <span class="chart-year">2025</span>
+              </div>
+              <div class="chart-stack" id="chart-stack" role="img" aria-label="Distribución global de la riqueza">
+                <span class="chart-segment segment-bottom" id="segment-bottom"></span>
+                <span class="chart-segment segment-middle" id="segment-middle"></span>
+                <span class="chart-segment segment-top" id="segment-top"></span>
+              </div>
+              <div class="chart-ticks" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div>
+              <div class="chart-legend" aria-live="polite">
+                <div class="legend-item"><span class="legend-swatch swatch-bottom"></span><span data-i18n="chart.bottom">50% inferior</span><strong id="value-bottom">2%</strong></div>
+                <div class="legend-item"><span class="legend-swatch swatch-middle"></span><span data-i18n="chart.middle">40% medio</span><strong id="value-middle">24%</strong></div>
+                <div class="legend-item"><span class="legend-swatch swatch-top"></span><span data-i18n="chart.top">10% superior</span><strong id="value-top">74%</strong></div>
+              </div>
+              <p class="chart-note" id="chart-note" data-i18n="chart.wealthNote">Riqueza personal neta: activos financieros y no financieros, menos deudas. Las proporciones están redondeadas.</p>
+            </div>
+            <aside class="one-percent-panel" aria-labelledby="one-percent-title">
+              <p class="eyebrow" data-i18n="callout.eyebrow">En el extremo superior</p>
+              <p class="big-number" id="top-one-value">37<span>%</span></p>
+              <h3 id="one-percent-title" data-i18n="callout.wealthTitle">del patrimonio personal global</h3>
+              <p id="top-one-copy" data-i18n="callout.wealthCopy">pertenece al 1% de adultos con más riqueza.</p>
+              <div class="callout-rule"></div>
+              <p class="callout-footnote" data-i18n="callout.note">La concentración económica es una señal para investigar, no una medida directa del poder político.</p>
+            </aside>
+          </div>
+
+          <div class="source-line">
+            <span data-i18n="data.sourceLabel">Fuente principal:</span>
+            <a href="https://wir2026.wid.world/" target="_blank" rel="noreferrer" data-i18n="data.source">World Inequality Report 2026</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://wid.world/percentiles/" target="_blank" rel="noreferrer" data-i18n="data.method">Cómo leer los percentiles</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="influence-section section-space" aria-labelledby="influence-title">
+        <div class="page-width influence-grid">
+          <div>
+            <p class="eyebrow eyebrow-dark" data-i18n="influence.eyebrow">Riqueza no es lo mismo que decisión</p>
+            <h2 id="influence-title" data-i18n="influence.title">Sigamos el rastro del poder con preguntas verificables.</h2>
+          </div>
+          <div class="influence-content">
+            <p data-i18n="influence.intro">El patrimonio puede abrir puertas, pero este conjunto de datos no prueba quién decide una política. Para estudiar la influencia hacen falta otras fuentes, con contexto y contraste.</p>
+            <div class="question-list">
+              <div><span class="question-index">01</span><p data-i18n="influence.q1">¿Quién financia campañas y actividades de incidencia?</p></div>
+              <div><span class="question-index">02</span><p data-i18n="influence.q2">¿Quién es propietario de medios y plataformas?</p></div>
+              <div><span class="question-index">03</span><p data-i18n="influence.q3">¿Qué intereses aparecen en las reglas y quién puede participar?</p></div>
+            </div>
+            <p class="source-caveat" data-i18n="influence.note">Estas son líneas de investigación, no resultados atribuidos al gráfico de riqueza.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="voices-section section-space" id="voces" aria-labelledby="voices-title">
+        <div class="page-width voices-grid">
+          <div class="voices-heading">
+            <p class="eyebrow" data-i18n="voices.eyebrow">Historias con dignidad y contexto</p>
+            <h2 id="voices-title" data-i18n="voices.title">El 99% no es una sola voz.</h2>
+          </div>
+          <div class="voices-copy">
+            <p class="voices-lead" data-i18n="voices.lead">Cada vida merece ser escuchada sin convertirla en consigna.</p>
+            <p data-i18n="voices.copy">Este espacio está abierto a relatos de despertar, organización y transformación. Aún no presentamos testimonios: publicaremos historias reales sólo con consentimiento, revisión y contexto.</p>
+            <button class="button button-outline" type="button" id="open-story" data-i18n="voices.action">Preparar una historia</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="participate-section section-space" id="participa" aria-labelledby="participate-title">
+        <div class="page-width participate-inner">
+          <div class="participate-orbit" aria-hidden="true"><span></span><i></i></div>
+          <p class="eyebrow" data-i18n="participate.eyebrow">Una libertad que se practica en común</p>
+          <h2 id="participate-title" data-i18n="participate.title">Únete al 99% para liberar tu poder.</h2>
+          <p data-i18n="participate.copy">Lee la fuente, comparte una pregunta y escucha a quien vive otra realidad. El cambio empieza con atención, verdad y comunidad.</p>
+          <div class="participate-actions">
+            <button class="button button-primary" id="share-site" type="button" data-i18n="participate.share">Compartir 99free</button>
+            <a class="button button-quiet" href="#mapa" data-i18n="participate.data">Volver a los datos</a>
+          </div>
+          <p class="share-status" id="share-status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="method-section section-space" id="metodo" aria-labelledby="method-title">
+        <div class="page-width method-grid">
+          <div>
+            <p class="eyebrow" data-i18n="method.eyebrow">Claridad antes que certeza</p>
+            <h2 id="method-title" data-i18n="method.title">Cómo leer este mapa.</h2>
+          </div>
+          <div class="method-details">
+            <details>
+              <summary data-i18n="method.item1">¿Qué significa “riqueza” aquí?</summary>
+              <p data-i18n="method.answer1">El World Inequality Report define la riqueza personal neta como activos financieros y no financieros de las personas, menos sus deudas. Los datos globales se expresan en paridad de poder adquisitivo para facilitar comparaciones.</p>
+            </details>
+            <details>
+              <summary data-i18n="method.item2">¿Por qué no suma exactamente 100%?</summary>
+              <p data-i18n="method.answer2">Las cifras publicadas están redondeadas. El gráfico mantiene los valores reportados y puede mostrar pequeñas diferencias en el total.</p>
+            </details>
+            <details>
+              <summary data-i18n="method.item3">¿La imagen de fondo muestra riqueza?</summary>
+              <p data-i18n="method.answer3">No. Es una imagen satelital de luces nocturnas de NASA/NOAA. La luz visible no equivale a riqueza, ingreso ni bienestar.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-main">
+        <a class="brand footer-brand" href="#inicio">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M26.4 5.1A16 16 0 1 0 34.9 29 13.2 13.2 0 1 1 26.4 5.1Z" fill="currentColor"/><circle cx="31.5" cy="7.2" r="1.4" fill="#e8f45c"/></svg>
+          <span>99free<span class="brand-dot">.</span></span>
+        </a>
+        <p data-i18n="footer.motto">Verdad compartida. Futuro en común.</p>
+        <a class="footer-top" href="#inicio" data-i18n="footer.top">Volver arriba ↑</a>
+      </div>
+      <div class="page-width footer-bottom">
+        <p data-i18n="footer.imageCredit">Imagen de la Tierra de noche: NASA/NOAA · Las luces no representan distribución de riqueza.</p>
+        <a href="https://science.nasa.gov/resource/earth-at-night/" target="_blank" rel="noreferrer" data-i18n="footer.imageSource">Fuente de imagen</a>
+      </div>
+    </footer>
+
+    <dialog class="story-dialog" id="story-dialog" aria-labelledby="story-title">
+      <div class="dialog-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark" data-i18n="dialog.eyebrow">Tu historia, bajo tu control</p>
+          <h2 id="story-title" data-i18n="dialog.title">Prepara un relato</h2>
+        </div>
+        <button class="dialog-close" type="button" id="close-story" aria-label="Close / Cerrar">×</button>
+      </div>
+      <p class="dialog-note" data-i18n="dialog.note">Nada se envía ni se guarda en 99free. Al preparar el texto, tú decides si compartirlo y con quién.</p>
+      <form id="story-form">
+        <label for="story-name" data-i18n="dialog.name">Nombre o seudónimo (opcional)</label>
+        <input id="story-name" name="name" autocomplete="nickname" maxlength="80">
+        <label for="story-place" data-i18n="dialog.place">Lugar (opcional)</label>
+        <input id="story-place" name="place" maxlength="100">
+        <label for="story-text" data-i18n="dialog.story">¿Qué te gustaría compartir?</label>
+        <textarea id="story-text" name="story" rows="5" maxlength="1600" required></textarea>
+        <button class="button button-primary" type="submit" data-i18n="dialog.copy">Preparar y copiar</button>
+      </form>
+      <textarea class="copy-fallback" id="story-output" rows="5" readonly hidden aria-label="Prepared story / Relato preparado"></textarea>
+      <p class="dialog-status" id="story-status" aria-live="polite"></p>
+    </dialog>
+  </body>
+</html>
